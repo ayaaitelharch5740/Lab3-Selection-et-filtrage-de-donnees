@@ -1,0 +1,36 @@
+id	nom
+1	Antoine de Saint-ExupÇry
+2	Victor Hugo
+3	Albert Camus
+id	nom
+1	Alice Dupont
+2	Mohamed El Idrissi
+3	Sara Benali
+titre	disponible
+Le Petit Prince	1
+Les MisÇrables	1
+titre
+L'êtranger
+email
+alice@example.com
+mohamed@example.com
+sara@example.com
+nom
+Alice Dupont
+Sara Benali
+titre	disponible
+L'êtranger	0
+Le Petit Prince	1
+Les MisÇrables	1
+id	nom	email
+1	Alice Dupont	alice@example.com
+2	Mohamed El Idrissi	mohamed@example.com
+3	Sara Benali	sara@example.com
+id	titre	disponible
+9	L'êtranger	0
+8	Les MisÇrables	1
+7	Le Petit Prince	1
+id	nom
+1	Antoine de Saint-ExupÇry
+2	Victor Hugo
+3	Albert Camus
